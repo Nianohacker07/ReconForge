@@ -152,6 +152,21 @@ go install github.com/bp0lr/gauplus@latest
 go install github.com/tomnomnom/unfurl@latest
 go install github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest
 
+# =============================
+# 🎯 Install XSS Testing Tools
+# =============================
+echo "[*] Installing XSS Payloader..."
+# Copy XSS Payloader to tools directory
+cp xss-payloader.py "$TOOLS_DIR/" 2>/dev/null || echo "XSS Payloader not found in current directory"
+# Make it executable and add to system path
+if [ -f "xss-payloader.py" ]; then
+    chmod +x xss-payloader.py
+    sudo cp xss-payloader.py /usr/local/bin/xss-payloader
+    echo "[+] XSS Payloader installed successfully"
+else
+    echo "[-] XSS Payloader not found - skipping installation"
+fi
+
 # =====================
 # ✅ Done
 # =====================

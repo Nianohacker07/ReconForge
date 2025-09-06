@@ -36,6 +36,7 @@
 - [`Nikto`](https://github.com/sullo/nikto)
 - [`sqlmap`](https://github.com/sqlmapproject/sqlmap)
 - [`XSStrike`](https://github.com/s0md3v/XSStrike)
+- [`XSS Payloader`](./xss-payloader.py) - Custom XSS payload generator
 - [`wafw00f`](https://github.com/EnableSecurity/wafw00f)
 - [`subzy`](https://github.com/LukaSikic/subzy)
 
@@ -88,6 +89,29 @@
 git clone https://github.com/Nianohacker07/ReconForge
 cd ReconForge
 ```
+
+## 🎯 XSS Payloader Tool
+
+ReconForge includes a custom XSS payload generator for security testing:
+
+```bash
+# List available payload categories
+xss-payloader --list
+
+# Generate basic XSS payloads
+xss-payloader -c basic
+
+# Generate filter bypass payloads
+xss-payloader -c filter_bypass
+
+# Generate URL-encoded payloads
+xss-payloader -c basic -u
+
+# Output in JSON format
+xss-payloader -c advanced -f json
+```
+
+Available categories: `basic`, `encoded`, `filter_bypass`, `advanced`, `polyglot`
 ## 🧪 How to Run the Script ? 
 
 1. Make the script executable:
