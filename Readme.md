@@ -32,6 +32,7 @@
 - [`altdns`](https://github.com/infosec-au/altdns)
 
 ### 🔒 Vulnerability Scanning
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
 - [`Nuclei`](https://github.com/projectdiscovery/nuclei)
 - [`Nikto`](https://github.com/sullo/nikto)
 - [`sqlmap`](https://github.com/sqlmapproject/sqlmap)
